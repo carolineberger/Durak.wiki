@@ -1,0 +1,1 @@
+Game of Durak programmed for University of Bologna Mobile Applications Laboratory.
