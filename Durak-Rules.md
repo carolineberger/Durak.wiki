@@ -6,6 +6,6 @@ Deal: Each player starts with 6 cards. Begins with first card of the deck flippe
 
 Order of value: Ace, King, Queen, Jack, 10, ..., 2
 
-Rules: One player plays a card (attacker), the other must play a higher card of the same suit or the trump suit (defender). If the defender cannot play a higher card, their turn is skipped, and the attacker plays again. The played cards are discarded. Each player must maintain 6 cards in their deck. 
+Rules: One player, the attacker plays a card, the other, the defender, must play a higher card of the same suit or the trump suit. If the defender cannot play a higher card, the defender's turn is skipped, and the attacker plays again. The played cards are discarded. Each player must maintain 6 cards in their deck. 
 
 Objective: At the end of the game have no cards left.
