@@ -11,4 +11,6 @@
 8. Be made aware of the results of the game.
 9. Access own win/loss statistics and other's win/loss statistics.
 
-notes: How many players should be able to play? Should teaming be implemented with 4 and 6 players?
+notes: How many players should be able to play? Should teaming be implemented with 4 and 6 players? 
+
+****** REQUIRED: **Players from around the world must be able to play together.**
