@@ -2,7 +2,7 @@
 1. Start game.
    * Invite friend(s) to play a game.
    * Accept an invitation to play a game.
-2. End game.
+2. Forfeit game.
 3. Chat with other player(s).
 4. Be made aware of the trump suit.
 5. Draw cards.
